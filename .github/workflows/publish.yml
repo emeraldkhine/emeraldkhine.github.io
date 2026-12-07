@@ -1,4 +1,4 @@
-name: Publish website
+                                                                            name: Publish website
 on:
   workflow_dispatch:
   push:
@@ -18,7 +18,9 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
-      - run: unzip -q emerald-website.zip -d public
+      - run: unzip -q -o emerald-website.zip -d public
+      - run: rsync -a --exclude='/.github' --exclude='/emerald-website.zip' --exclude='/public' --exclude='/README.md' ./ public/
+      - run: rm -rf public/businesses/thailand
       - uses: actions/upload-pages-artifact@v3
         with:
           path: public
