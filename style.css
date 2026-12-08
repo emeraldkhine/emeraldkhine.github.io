@@ -535,3 +535,19 @@ html:has(body.ek){overflow-x:hidden}
 .ek-foot-cta{font-size:clamp(2.2rem,6vw,6rem);line-height:.95}
 .ek-hero .ek-display{font-size:clamp(2.6rem,6vw,6rem);line-height:.95}
 .ek-hero .ek-rotator{font-size:clamp(1.3rem,2.4vw,2.2rem)}
+/* Lighter, slightly smaller headings */
+.ek h1,.ek h2,.ek h3,.ek blockquote,.ek .ek-big,.ek .ek-rotator,.ek .ek-foot-cta,.ek .ek-worlds-quote,.ek .ek-marquee span{font-weight:340;font-variation-settings:"opsz" 72}
+.ek-display{font-size:clamp(2.6rem,7vw,7rem)}
+.ek-shero .ek-display{font-size:clamp(2.5rem,5.6vw,6rem)}
+.ek-hero .ek-display{font-size:clamp(2.4rem,5.4vw,5.4rem)}
+.ek-h2{font-size:clamp(2rem,4.2vw,4rem)}
+.ek-creator .ek-big{font-size:clamp(3.2rem,8vw,7.5rem)}
+.ek-band blockquote{font-size:clamp(1.9rem,4.6vw,4.6rem)}
+.ek-chapter h2{font-size:clamp(1.8rem,3.2vw,2.9rem)}
+.ek-chapter-num{font-size:clamp(3rem,6vw,5.4rem)}
+.ek-world h3{font-size:clamp(1.7rem,2.6vw,2.5rem)}
+.ek-card h3{font-size:clamp(1.6rem,2.5vw,2.2rem)}
+.ek-worlds-quote{font-size:clamp(1.4rem,2.6vw,2.3rem)}
+.ek-marquee span{font-size:clamp(1.5rem,3.2vw,2.8rem)}
+.ek-foot-cta{font-size:clamp(2rem,5.2vw,5.2rem)}
+.ek-stat strong{font-size:clamp(2.2rem,4.2vw,3.8rem);font-weight:300}
