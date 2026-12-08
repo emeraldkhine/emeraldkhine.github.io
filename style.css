@@ -532,3 +532,4 @@ html:has(body.ek){overflow-x:hidden}
 .ek-world-body{padding:clamp(1.5rem,3vw,2.5rem);background:var(--f)}
 .ek-sense{margin:0 0 .75rem;height:1.25em;font-size:clamp(1.6rem,2.6vw,2.4rem)}
 .ek-world.business{padding-top:clamp(1.5rem,3vw,2.75rem)}
+.ek-foot-cta{font-size:clamp(2.2rem,6vw,6rem);line-height:.95}
