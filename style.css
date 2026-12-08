@@ -523,3 +523,12 @@ html:has(body.ek){overflow-x:hidden}
 .ek-prodribbon img{width:100%;height:100%;object-fit:cover}
 .ek .business-copy .button{border-radius:100vw;padding:.8rem 1.4rem;letter-spacing:.06em;transition:background .4s,color .4s}
 .ek .business-copy .button:not(.outline):hover{background:var(--gold);border-color:var(--gold);color:var(--f)}
+/* Two worlds: creative card with a clean photo and cycling words below */
+.ek-world.creative{padding:0;justify-content:flex-start}
+.ek-world.creative::before{display:none}
+.ek-world-img{position:relative;flex:1 1 auto;min-height:18rem;overflow:hidden}
+.ek-world-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:30% 45%;opacity:1!important;transition:transform 2s var(--ease)}
+.ek-world.creative:hover .ek-world-img img{transform:scale(1.05)}
+.ek-world-body{padding:clamp(1.5rem,3vw,2.5rem);background:var(--f)}
+.ek-sense{margin:0 0 .75rem;height:1.25em;font-size:clamp(1.6rem,2.6vw,2.4rem)}
+.ek-world.business{padding-top:clamp(1.5rem,3vw,2.75rem)}
