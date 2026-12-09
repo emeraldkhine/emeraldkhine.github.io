@@ -551,3 +551,5 @@ html:has(body.ek){overflow-x:hidden}
 .ek-marquee span{font-size:clamp(1.5rem,3.2vw,2.8rem)}
 .ek-foot-cta{font-size:clamp(2rem,5.2vw,5.2rem)}
 .ek-stat strong{font-size:clamp(2.2rem,4.2vw,3.8rem);font-weight:300}
+.ek-stat span a{color:inherit;text-decoration:underline;text-underline-offset:3px;text-decoration-color:rgba(201,169,97,.6)}
+.ek-stat span a:hover{color:var(--gold)}
