@@ -661,7 +661,7 @@ html:has(body.ek){overflow-x:hidden}
 .ek-pull{font-weight:400!important}
 /* band with a portrait photo: photo on the right half, uncropped face */
 .ek-band-split{min-height:80vh}
-.ek-band-split>img{inset:0 0 0 auto;width:50%;height:100%;object-position:50% 72%;opacity:1}
+.ek-band-split>img{inset:0 0 0 auto;width:50%;height:100%;object-position:50% 96%;opacity:1}
 .ek-band-split::before{content:"";position:absolute;inset:0 0 0 auto;width:50%;z-index:1;pointer-events:none;background:linear-gradient(90deg,var(--f) 0%,rgba(20,36,28,0) 35%)}
 .ek-band-split .ek-wrap{position:relative;z-index:2}
 .ek-band-split blockquote,.ek-band-split p{max-width:46%}
