@@ -150,19 +150,6 @@ form?.addEventListener("submit", async event => {
 
   if (calm || !fine) return;
 
-  // Custom cursor
-  const dot = document.createElement("div"); dot.className = "ek-cursor";
-  const ring = document.createElement("div"); ring.className = "ek-cursor-ring";
-  body.append(dot, ring);
-  let mx = innerWidth / 2, my = innerHeight / 2, rx = mx, ry = my;
-  addEventListener("pointermove", e => { mx = e.clientX; my = e.clientY; dot.style.transform = `translate(${mx}px, ${my}px) translate(-50%,-50%)`; }, { passive: true });
-  const loop = () => { rx += (mx - rx) * 0.16; ry += (my - ry) * 0.16; ring.style.transform = `translate(${rx}px, ${ry}px) translate(-50%,-50%)`; requestAnimationFrame(loop); };
-  loop();
-  document.querySelectorAll("a, button, input, textarea").forEach(el => {
-    el.addEventListener("pointerenter", () => ring.classList.add("hover"));
-    el.addEventListener("pointerleave", () => ring.classList.remove("hover"));
-  });
-
   // Magnetic buttons
   document.querySelectorAll(".ek-btn").forEach(b => {
     b.addEventListener("pointermove", e => {
