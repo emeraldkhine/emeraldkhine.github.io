@@ -49,7 +49,7 @@ form?.addEventListener("submit", async event => {
     let seen = false;
     try { seen = sessionStorage.getItem("ek-seen") === "1"; sessionStorage.setItem("ek-seen", "1"); } catch {}
     if (seen || calm) loader.remove();
-    else setTimeout(() => { loader.classList.add("done"); setTimeout(() => loader.remove(), 1400); }, 1300);
+    else setTimeout(() => { loader.classList.add("done"); setTimeout(() => loader.remove(), 900); }, 450);
   }
 
   // Split headings into words
