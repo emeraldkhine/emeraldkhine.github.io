@@ -116,7 +116,7 @@ input,select,textarea{width:100%;padding:.65rem;font:inherit;color:var(--ink);bo
 .editorial-pills a,.editorial-kicker{font-size:.75rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
 .editorial-hero{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);min-height:clamp(28rem,51vw,49rem)}
 .editorial-hero-copy{padding:clamp(2rem,6vw,7rem);align-self:center}
-.editorial-hero h2,.editorial-businesses h2,.editorial-leadership h2,.editorial-global h2,.editorial-connect h2{font-family:Didot,"Bodoni 72",Georgia,serif;font-size:clamp(2.8rem,6vw,6.25rem)}
+.editorial-hero h2,.editorial-businesses h2,.editorial-leadership h2,.editorial-global h2,.editorial-connect h2{font-family:var(--se);font-size:clamp(2.8rem,6vw,6.25rem)}
 .editorial-hero h2{font-size:clamp(2.8rem,5.1vw,5.45rem)}
 .editorial-kicker{max-width:37ch;margin-top:1.2rem;line-height:1.85}
 .editorial-hero figure{position:relative;min-height:100%}
@@ -174,7 +174,7 @@ input,select,textarea{width:100%;padding:.65rem;font:inherit;color:var(--ink);bo
 .portrait-stage .portrait-hero-frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:56% center;border:0}
 .portrait-stage .portrait-hero-frame::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 72%,var(--deep));pointer-events:none}
 .portrait-stage .editorial-hero-copy{position:relative;align-self:center;padding:clamp(1.6rem,5vw,5.25rem) clamp(1.4rem,5vw,5rem) clamp(1.6rem,5vw,5.25rem) clamp(.4rem,2vw,2rem)}
-.portrait-stage h1{font-family:Didot,"Bodoni 72",Georgia,serif;font-size:clamp(3.15rem,8.8vw,8.5rem);letter-spacing:-.06em;line-height:.86}
+.portrait-stage h1{font-family:var(--se);font-size:clamp(3.15rem,8.8vw,8.5rem);letter-spacing:-.06em;line-height:.86}
 .portrait-hero-roles{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:1.15rem}
 .portrait-hero-roles span{display:inline-block;background:var(--butter);color:var(--deep);padding:.4rem .65rem;font-size:.75rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
 .portrait-hero-roles span:nth-child(2){background:var(--blue)}
@@ -230,7 +230,7 @@ footer .social-links{flex-basis:100%}
 /* =========================================================
    Creative redesign layer (pages with body.ek)
    ========================================================= */
-.ek{--f:#14241C;--em:#224235;--moss:#5E7A2E;--gold:#F3E099;--iv:#F6F1E7;--ink:#1C1F1C;--se:"Fraunces",Georgia,serif;--sa:Inter,system-ui,sans-serif;--ease:cubic-bezier(.22,1,.36,1);background:var(--iv);color:var(--ink);font-family:var(--sa);overflow-x:hidden}
+.ek{--f:#14241C;--em:#224235;--moss:#5E7A2E;--gold:#F3E099;--iv:#F6F1E7;--ink:#1C1F1C;--se:"Geist","Noto Sans Myanmar",system-ui,sans-serif;--sa:Inter,system-ui,sans-serif;--ease:cubic-bezier(.22,1,.36,1);background:var(--iv);color:var(--ink);font-family:var(--sa);overflow-x:hidden}
 .ek h1,.ek h2,.ek h3,.ek blockquote,.ek .wordmark{font-family:var(--se);font-weight:400;letter-spacing:-.02em}
 .ek em{font-style:italic}
 .ek ::selection{background:var(--gold);color:var(--f)}
@@ -646,7 +646,7 @@ html:has(body.ek){overflow-x:hidden}
 .ek-card:hover{box-shadow:0 30px 60px -30px rgba(20,36,28,.45),0 0 0 1px var(--butter-ink)}
 .ek-dark .ek-chapter-num,.ek-dark .ek-belief b{color:var(--gold)}
 /* ===== Minimal typography: one clean sans (Geist) ===== */
-:root{--se:"Geist","Noto Sans Myanmar",system-ui,sans-serif;--sa:"Geist","Noto Sans Myanmar",system-ui,sans-serif;--serif:var(--se);--sans:var(--sa)}
+:root,.ek,body.ek,html .ek{--se:"Geist","Noto Sans Myanmar",system-ui,sans-serif;--sa:"Geist","Noto Sans Myanmar",system-ui,sans-serif;--serif:var(--se);--sans:var(--sa)}
 .ek,.ek body,body{font-family:var(--sa);letter-spacing:-.005em}
 .ek h1,.ek h2,.ek h3,.ek-display,.ek-h2,.ek-big,.ek-loader span,.ek-rotator,.ek-pull,blockquote,.ek-band blockquote,.ek-stat strong,.ek-brand-facts strong,.ek-glance strong,.ek-facts strong,.ek-chapter-num,.ek-belief b,.ek-foot-cta,.ek-marquee span,.wordmark,.ek-logo,.ek-countries h2,.ek-countries span{font-family:var(--se)!important;font-variation-settings:normal!important;font-style:normal!important}
 .ek-display,.ek-h2,.ek-big,.ek-band blockquote,.ek-foot-cta{font-weight:400!important;letter-spacing:-.035em!important;line-height:1.04!important}
