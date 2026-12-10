@@ -585,3 +585,17 @@ html:has(body.ek){overflow-x:hidden}
 .ek-trio ul{padding:0;list-style:none}
 .ek-trio li{padding:.45rem 0;border-bottom:1px solid rgba(34,66,53,.15)}
 @media(max-width:900px){.ek-glance{grid-template-columns:repeat(3,minmax(0,1fr))}.ek-why-grid,.ek-trio{grid-template-columns:1fr}}
+/* floating product collage (businesses hero) */
+.ek-float{position:relative;background:radial-gradient(120% 90% at 60% 45%,#224235 0%,#14241C 70%);overflow:hidden;min-height:clamp(520px,80vh,760px)}
+.ek-float figure{position:absolute;margin:0;border-radius:22px;overflow:hidden;box-shadow:0 30px 60px -20px rgba(0,0,0,.55),0 0 0 1px rgba(201,169,97,.18);animation:ekFloat 9s ease-in-out infinite;will-change:transform}
+.ek-float img{position:static;inset:auto;display:block;width:100%;height:100%;object-fit:cover}
+.ek-float .f1{width:34%;aspect-ratio:1;left:34%;top:30%;z-index:3;--r:-2deg;animation-delay:0s}
+.ek-float .f2{width:24%;aspect-ratio:1;left:8%;top:12%;--r:-7deg;animation-delay:-2s}
+.ek-float .f3{width:22%;aspect-ratio:1;left:70%;top:9%;--r:6deg;animation-delay:-4s}
+.ek-float .f4{width:23%;aspect-ratio:1;left:6%;top:58%;--r:5deg;animation-delay:-1s}
+.ek-float .f5{width:20%;aspect-ratio:1;left:74%;top:52%;--r:-5deg;animation-delay:-5s}
+.ek-float .f6{width:16%;aspect-ratio:1;left:42%;top:4%;--r:4deg;animation-delay:-3s;opacity:.92}
+.ek-float .f7{width:17%;aspect-ratio:1;left:46%;top:78%;--r:-4deg;animation-delay:-6s;opacity:.92}
+@keyframes ekFloat{0%,100%{transform:translateY(0) rotate(var(--r,0deg))}50%{transform:translateY(-16px) rotate(calc(var(--r,0deg) + 1.5deg))}}
+@media (prefers-reduced-motion:reduce){.ek-float figure{animation:none;transform:rotate(var(--r,0deg))}}
+@media (max-width:800px){.ek-float{min-height:420px}.ek-float figure{border-radius:16px}}
