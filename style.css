@@ -645,3 +645,17 @@ html:has(body.ek){overflow-x:hidden}
 .ek-form input:focus,.ek-form textarea:focus{border-bottom-color:var(--butter-ink);box-shadow:0 1px 0 var(--butter-ink)}
 .ek-card:hover{box-shadow:0 30px 60px -30px rgba(20,36,28,.45),0 0 0 1px var(--butter-ink)}
 .ek-dark .ek-chapter-num,.ek-dark .ek-belief b{color:var(--gold)}
+/* ===== Minimal typography: one clean sans (Geist) ===== */
+:root{--se:"Geist","Noto Sans Myanmar",system-ui,sans-serif;--sa:"Geist","Noto Sans Myanmar",system-ui,sans-serif;--serif:var(--se);--sans:var(--sa)}
+.ek,.ek body,body{font-family:var(--sa);letter-spacing:-.005em}
+.ek h1,.ek h2,.ek h3,.ek-display,.ek-h2,.ek-big,.ek-loader span,.ek-rotator,.ek-pull,blockquote,.ek-band blockquote,.ek-stat strong,.ek-brand-facts strong,.ek-glance strong,.ek-facts strong,.ek-chapter-num,.ek-belief b,.ek-foot-cta,.ek-marquee span,.wordmark,.ek-logo,.ek-countries h2,.ek-countries span{font-family:var(--se)!important;font-variation-settings:normal!important;font-style:normal!important}
+.ek-display,.ek-h2,.ek-big,.ek-band blockquote,.ek-foot-cta{font-weight:400!important;letter-spacing:-.035em!important;line-height:1.04!important}
+.ek h3,.ek-brand-story h3,.ek-brand-sub,.ek-trio h2,.ek-why h3{font-weight:500!important;letter-spacing:-.015em}
+.ek em,.ek-display em,.ek-h2 em,blockquote em,.ek-foot-cta em{font-style:normal!important;opacity:.55}
+.ek-dark em,.ek-shero em,.ek-hero em,.ek-band em{opacity:.6}
+.ek-rotator{font-weight:400!important;letter-spacing:-.02em}
+.ek-stat strong,.ek-brand-facts strong,.ek-glance strong,.ek-facts strong{font-weight:300!important;letter-spacing:-.04em!important}
+.ek-chapter-num,.ek-belief b{font-weight:300!important;letter-spacing:-.04em}
+.ek-eyebrow{letter-spacing:.14em;font-weight:500;font-size:.72rem}
+.ek-marquee span{font-weight:300!important;letter-spacing:-.03em}
+.ek-pull{font-weight:400!important}
